@@ -1,6 +1,6 @@
 # ⚡ Smart Electricity Intelligence System
 
-Live App: https://smart-electricity-system-ke59b4xx5c9lq7hujhdm8l.streamlit.app/
+Live App:(https://smart-electricity-system-wplswmbkulpibh2ecscrgm.streamlit.app/)
 
 ## Features
 - Upload electricity dataset (CSV/TXT)
